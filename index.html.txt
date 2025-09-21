@@ -1,0 +1,14 @@
+<DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+<title>Document</title>
+</head>
+<body>
+ <h1>Привіт!</h1>
+ <p>Мене звати Кавун Вероніка Олександрівна</p>
+ <p>Я навчаюсь на факультеті Соціальної педагогіки та психології за спеціальністю Логопедія, у
+групі 6.0164</p>
+</body>
+</html>
